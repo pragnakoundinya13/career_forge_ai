@@ -54,10 +54,10 @@ const initialMessages: Message[] = [
   {
     id: "1",
     sender: "assistant",
-    text: "Hello! I am your **CareerForge AI Assistant**. I have analyzed your candidate profile and academic track. How can I assist with your placement strategy today?",
+    text: "Hi! I'm your Career Assistant. What career question can I help you with?",
     timestamp: "10:00 AM",
-    tags: ["Resume Optimization", "Interview Prep", "Skill Roadmap"],
-    suggestions: ["Analyze My Resume", "Generate Career Roadmap", "Start Mock Interview"],
+    tags: ["Career Assistant"],
+    suggestions: ["How do I become a software engineer?", "How do I get an internship?", "What skills should I learn?"],
   },
 ];
 
@@ -526,7 +526,7 @@ export function CareerAssistant() {
                   ref={fileInputRef}
                   onChange={handleFileSelect}
                   multiple
-                  accept="image/*,.pdf,.txt,.doc,.docx,.js,.ts,.json,.html,.css"
+                  accept="image/*,.pdf,.txt,.doc,.docx,.xlsx,.xls,.pptx,.ppt,.md,.csv,.json,.js,.ts,.html,.css"
                   className="hidden"
                 />
 

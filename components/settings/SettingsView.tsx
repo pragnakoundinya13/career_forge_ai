@@ -212,9 +212,47 @@ export function SettingsView() {
 
         {activeTab === "ai" && (
           <div className="space-y-4 max-w-xl">
-            <h2 className="text-headline-sm text-on-surface font-semibold">AI Assistant Configuration</h2>
+            <h2 className="text-headline-sm text-on-surface font-semibold">OpenRouter AI Configuration</h2>
+            <p className="text-body-sm text-on-surface-variant">
+              Configure your secret OpenRouter API Key and AI model provider for the Placement Co-pilot.
+            </p>
 
-            <label className="flex items-center justify-between rounded-lg border border-outline-variant bg-surface-container p-4 cursor-pointer">
+            <div className="space-y-1.5">
+              <Label htmlFor="openRouterKey" className="text-label-md text-on-surface-variant">
+                OpenRouter API Key
+              </Label>
+              <Input
+                id="openRouterKey"
+                type="password"
+                placeholder="Enter your OpenRouter API Key..."
+                className="h-10 bg-surface font-mono text-sm"
+              />
+              <p className="text-[12px] text-on-surface-variant">
+                API Key is stored securely on the server and is never exposed to the client browser.
+              </p>
+            </div>
+
+            <div className="space-y-1.5">
+              <Label htmlFor="openRouterModel" className="text-label-md text-on-surface-variant">
+                Selected AI Model
+              </Label>
+              <select
+                id="openRouterModel"
+                defaultValue="meta-llama/llama-3.3-70b-instruct"
+                className="h-10 w-full rounded-md border border-outline-variant bg-surface px-3 py-2 text-body-sm text-on-surface"
+              >
+                <option value="meta-llama/llama-3.3-70b-instruct">meta-llama/llama-3.3-70b-instruct (Default)</option>
+                <option value="openai/gpt-5">openai/gpt-5</option>
+                <option value="openai/gpt-5-mini">openai/gpt-5-mini</option>
+                <option value="anthropic/claude-sonnet-4">anthropic/claude-sonnet-4</option>
+                <option value="google/gemini-2.5-flash">google/gemini-2.5-flash</option>
+                <option value="deepseek/deepseek-chat">deepseek/deepseek-chat</option>
+                <option value="mistralai/mistral-large">mistralai/mistral-large</option>
+                <option value="qwen/qwen3-235b-a22b">qwen/qwen3-235b-a22b</option>
+              </select>
+            </div>
+
+            <label className="flex items-center justify-between rounded-lg border border-outline-variant bg-surface-container p-4 cursor-pointer mt-4">
               <div>
                 <div className="text-label-md font-semibold text-on-surface">Automatic ATS Resume Scoring</div>
                 <div className="text-body-sm text-on-surface-variant">
