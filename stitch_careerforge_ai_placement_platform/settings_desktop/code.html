@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings - CareerForge AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#2fd9f4",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-lowest": "#000f21",
+                        "tertiary-fixed": "#ffddb8",
+                        "surface": "#031427",
+                        "surface-bright": "#2a3a4f",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#001f25",
+                        "surface-container-low": "#0b1c30",
+                        "on-surface-variant": "#bbc9cd",
+                        "inverse-primary": "#006877",
+                        "surface-container": "#102034",
+                        "surface-variant": "#26364a",
+                        "on-background": "#d3e4fe",
+                        "on-secondary-container": "#adb4ce",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "surface-container-highest": "#26364a",
+                        "error-container": "#93000a",
+                        "background": "#031427",
+                        "tertiary": "#ffd6a7",
+                        "on-surface": "#d3e4fe",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-error": "#690005",
+                        "on-secondary": "#283044",
+                        "secondary-fixed-dim": "#bec6e0",
+                        "surface-container-high": "#1b2b3f",
+                        "secondary": "#bec6e0",
+                        "inverse-on-surface": "#213145",
+                        "on-primary-fixed-variant": "#004e5a",
+                        "surface-dim": "#031427",
+                        "on-tertiary": "#472a00",
+                        "on-primary": "#00363e",
+                        "outline-variant": "#3c494c",
+                        "on-tertiary-fixed": "#2a1700",
+                        "inverse-surface": "#d3e4fe",
+                        "primary": "#8aebff",
+                        "primary-fixed": "#a2eeff",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed": "#131b2e",
+                        "secondary-fixed": "#dae2fd",
+                        "tertiary-container": "#ffb147",
+                        "outline": "#859397",
+                        "primary-fixed-dim": "#2fd9f4",
+                        "primary-container": "#22d3ee",
+                        "on-primary-container": "#005763",
+                        "secondary-container": "#3f465c",
+                        "on-tertiary-container": "#704500"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "xxl": "48px",
+                        "sm": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["JetBrains Mono"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-sm": ["JetBrains Mono"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #031427; /* Fallback to bg-surface */
+            color: #d3e4fe; /* Fallback to text-on-surface */
+        }
+        /* Hide scrollbar for clean IDE look */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #031427; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #26364a; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3c494c; 
+        }
+        
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #8aebff;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #8aebff;
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: white;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex">
+<!-- SideNavBar -->
+<nav aria-label="Main Navigation" class="hidden lg:flex flex-col h-screen py-lg bg-surface-container-lowest h-full w-64 fixed left-0 top-0 border-r border-outline-variant z-10">
+<div class="px-lg mb-xl flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="rocket_launch" data-weight="fill" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<div>
+<h1 class="font-headline-md text-headline-md font-black text-primary">Forge AI</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Career Co-pilot</p>
+</div>
+</div>
+<div class="flex-1 flex flex-col gap-sm overflow-y-auto">
+<a class="flex items-center gap-sm text-on-surface-variant px-md py-sm hover:bg-surface-container-high transition-all group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="smart_toy">smart_toy</span>
+<span class="font-label-md text-label-md">Career Assistant</span>
+</a>
+<a class="flex items-center gap-sm text-on-surface-variant px-md py-sm hover:bg-surface-container-high transition-all group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="description">description</span>
+<span class="font-label-md text-label-md">Resume Builder</span>
+</a>
+<a class="flex items-center gap-sm text-on-surface-variant px-md py-sm hover:bg-surface-container-high transition-all group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="interpreter_mode">interpreter_mode</span>
+<span class="font-label-md text-label-md">Mock Interviews</span>
+</a>
+<a class="flex items-center gap-sm text-on-surface-variant px-md py-sm hover:bg-surface-container-high transition-all group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="analytics">analytics</span>
+<span class="font-label-md text-label-md">Skill Gap Analysis</span>
+</a>
+<a class="flex items-center gap-sm bg-secondary-container text-on-secondary-container border-l-4 border-primary px-md py-sm translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined text-primary" data-icon="settings" data-weight="fill" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-label-md text-label-md text-primary">Settings</span>
+</a>
+</div>
+<div class="px-lg mt-auto">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md py-sm px-md rounded hover:bg-primary-fixed-dim transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest">
+                Upload Resume
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 lg:ml-64 flex flex-col min-h-screen max-w-full">
+<!-- TopNavBar (Mobile only, simplified for settings context) -->
+<header class="lg:hidden bg-surface border-b border-outline-variant flex justify-between items-center w-full px-md py-sm sticky top-0 z-20">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">Settings</h1>
+<button aria-label="Open Menu" class="text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</header>
+<!-- Settings Content -->
+<div class="flex-1 p-margin-mobile md:p-lg lg:p-xxl max-w-container-max mx-auto w-full">
+<header class="mb-xl hidden lg:block">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">System Configuration</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm">Manage your CareerForge AI preferences and integrations.</p>
+</header>
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-lg lg:gap-xl">
+<!-- Left Column: Primary Settings -->
+<div class="xl:col-span-8 space-y-lg lg:space-y-xl">
+<!-- Account Section -->
+<section class="bg-surface-container-low rounded-lg border border-outline-variant p-lg">
+<div class="flex items-center gap-sm mb-lg border-b border-outline-variant pb-sm">
+<span class="material-symbols-outlined text-primary" data-icon="manage_accounts">manage_accounts</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Account Credentials</h3>
+</div>
+<div class="space-y-lg">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs uppercase tracking-wider" for="email">Primary Email</label>
+<input class="w-full bg-surface-container-highest border border-outline-variant rounded px-md py-sm font-label-md text-label-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="email" readonly="" type="email" value="alex.engineer@example.com"/>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-xs">Managed via enterprise SSO. Contact IT to change.</p>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-xs uppercase tracking-wider" for="password">Password Authentication</label>
+<div class="flex gap-md">
+<input class="flex-1 bg-surface-container-highest border border-outline-variant rounded px-md py-sm font-label-md text-label-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" disabled="" id="password" type="password" value="********"/>
+<button class="border border-primary text-primary px-md py-sm rounded font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-low">Update</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Notifications Section -->
+<section class="bg-surface-container-low rounded-lg border border-outline-variant p-lg">
+<div class="flex items-center gap-sm mb-lg border-b border-outline-variant pb-sm">
+<span class="material-symbols-outlined text-primary" data-icon="notifications_active">notifications_active</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Alert Configuration</h3>
+</div>
+<div class="space-y-md">
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-highest rounded transition-colors">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Placement Alerts</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Instant notifications for matching senior roles.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-surface border-4 border-surface-container-highest appearance-none cursor-pointer z-10" id="toggle_placement" name="toggle_placement" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer" for="toggle_placement"></label>
+</div>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-highest rounded transition-colors">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Application Deadlines</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">48-hour warnings for saved job opportunities.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-surface border-4 border-surface-container-highest appearance-none cursor-pointer z-10" id="toggle_deadlines" name="toggle_deadlines" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer" for="toggle_deadlines"></label>
+</div>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-highest rounded transition-colors">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Weekly Analytics Digest</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Summary of skill gap improvements and market trends.</p>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-surface border-4 border-surface-container-highest appearance-none cursor-pointer z-10" id="toggle_digest" name="toggle_digest" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer" for="toggle_digest"></label>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Secondary & Status Settings -->
+<div class="xl:col-span-4 space-y-lg lg:space-y-xl">
+<!-- SSO Status (High Priority Visual) -->
+<section class="bg-surface-bright rounded-lg border border-primary-container p-lg relative overflow-hidden shadow-[0_0_15px_rgba(34,211,238,0.1)]">
+<!-- Abstract Tech Background -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at top right, #22d3ee 0%, transparent 60%);"></div>
+<div class="relative z-10">
+<div class="flex items-center justify-between mb-md">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="vpn_key">vpn_key</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">SSO Status</h3>
+</div>
+<span class="bg-primary/20 text-primary font-label-sm text-label-sm px-2 py-1 rounded-full border border-primary/30 flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                                    Active
+                                </span>
+</div>
+<div class="space-y-sm">
+<div class="flex justify-between items-center border-b border-outline-variant pb-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Provider</span>
+<span class="font-label-md text-label-md text-on-surface">Okta Enterprise</span>
+</div>
+<div class="flex justify-between items-center border-b border-outline-variant pb-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Last Sync</span>
+<span class="font-label-md text-label-md text-on-surface">12 mins ago</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Session IP</span>
+<span class="font-label-md text-label-md text-on-surface">192.168.1.104</span>
+</div>
+</div>
+<button class="w-full mt-lg border border-outline-variant text-on-surface-variant py-xs rounded font-label-md text-label-md hover:bg-surface-container-highest hover:text-on-surface transition-colors">
+                                View Access Logs
+                            </button>
+</div>
+</section>
+<!-- App Theme -->
+<section class="bg-surface-container-low rounded-lg border border-outline-variant p-lg">
+<div class="flex items-center gap-sm mb-md border-b border-outline-variant pb-sm">
+<span class="material-symbols-outlined text-primary" data-icon="palette">palette</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Environment</h3>
+</div>
+<div class="flex items-center justify-between p-sm bg-surface-container-highest rounded border border-outline-variant">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="dark_mode">dark_mode</span>
+<span class="font-label-md text-label-md text-on-surface">IDE Dark Theme</span>
+</div>
+<span class="text-primary font-label-sm text-label-sm">Forced via Org Policy</span>
+</div>
+</section>
+<!-- Privacy -->
+<section class="bg-surface-container-low rounded-lg border border-outline-variant p-lg">
+<div class="flex items-center gap-sm mb-md border-b border-outline-variant pb-sm">
+<span class="material-symbols-outlined text-primary" data-icon="shield">shield</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Data Privacy</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">Manage how your assessment data is utilized for AI model training.</p>
+<button class="w-full flex justify-between items-center bg-surface-container-highest border border-outline-variant px-md py-sm rounded hover:border-primary transition-colors group">
+<span class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Manage Permissions</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary" data-icon="chevron_right">chevron_right</span>
+</button>
+</section>
+</div>
+</div>
+<!-- Save Action Bar -->
+<div class="mt-xl pt-lg border-t border-outline-variant flex justify-end gap-md">
+<button class="px-lg py-sm font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors focus:outline-none">
+                    Discard Changes
+                </button>
+<button class="bg-primary text-on-primary px-lg py-sm rounded font-label-md text-label-md hover:bg-primary-fixed-dim transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface">
+                    Apply Configuration
+                </button>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-surface w-full py-xl border-t border-outline-variant flex flex-col md:flex-row justify-between items-center px-lg max-w-container-max mx-auto mt-auto">
+<div class="font-label-md text-label-md font-bold text-on-surface mb-md md:mb-0">
+                © 2024 CareerForge AI. All rights reserved.
+            </div>
+<div class="flex gap-lg">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors focus:ring-2 focus:ring-primary outline-none rounded" href="#">Platform Status</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors focus:ring-2 focus:ring-primary outline-none rounded" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors focus:ring-2 focus:ring-primary outline-none rounded" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors focus:ring-2 focus:ring-primary outline-none rounded" href="#">Help Center</a>
+</div>
+</footer>
+</main>
+</body></html>

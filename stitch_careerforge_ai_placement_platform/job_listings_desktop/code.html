@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Job Listings - CareerForge AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#2fd9f4",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "surface-container-lowest": "#000f21",
+                      "tertiary-fixed": "#ffddb8",
+                      "surface": "#031427",
+                      "surface-bright": "#2a3a4f",
+                      "error": "#ffb4ab",
+                      "on-primary-fixed": "#001f25",
+                      "surface-container-low": "#0b1c30",
+                      "on-surface-variant": "#bbc9cd",
+                      "inverse-primary": "#006877",
+                      "surface-container": "#102034",
+                      "surface-variant": "#26364a",
+                      "on-background": "#d3e4fe",
+                      "on-secondary-container": "#adb4ce",
+                      "on-secondary-fixed-variant": "#3f465c",
+                      "surface-container-highest": "#26364a",
+                      "error-container": "#93000a",
+                      "background": "#031427",
+                      "tertiary": "#ffd6a7",
+                      "on-surface": "#d3e4fe",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "on-error": "#690005",
+                      "on-secondary": "#283044",
+                      "secondary-fixed-dim": "#bec6e0",
+                      "surface-container-high": "#1b2b3f",
+                      "secondary": "#bec6e0",
+                      "inverse-on-surface": "#213145",
+                      "on-primary-fixed-variant": "#004e5a",
+                      "surface-dim": "#031427",
+                      "on-tertiary": "#472a00",
+                      "on-primary": "#00363e",
+                      "outline-variant": "#3c494c",
+                      "on-tertiary-fixed": "#2a1700",
+                      "inverse-surface": "#d3e4fe",
+                      "primary": "#8aebff",
+                      "primary-fixed": "#a2eeff",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-fixed": "#131b2e",
+                      "secondary-fixed": "#dae2fd",
+                      "tertiary-container": "#ffb147",
+                      "outline": "#859397",
+                      "primary-fixed-dim": "#2fd9f4",
+                      "primary-container": "#22d3ee",
+                      "on-primary-container": "#005763",
+                      "secondary-container": "#3f465c",
+                      "on-tertiary-container": "#704500"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "lg": "24px",
+                      "margin-mobile": "16px",
+                      "md": "16px",
+                      "xl": "32px",
+                      "xs": "4px",
+                      "xxl": "48px",
+                      "sm": "8px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "JetBrains Mono"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body { background-color: #031427; color: #d3e4fe; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .filled-icon { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        /* Custom scrollbar for sidebar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #26364a; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #3c494c; }
+
+        /* Focus styles */
+        *:focus-visible { outline: 2px solid #8aebff; outline-offset: 2px; }
+      </style>
+</head>
+<body class="bg-background min-h-screen flex flex-col antialiased">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface-dim font-body-md text-body-md docked full-width top-0 border-b border-outline-variant dark:border-outline-variant flat no shadows z-50 sticky">
+<div class="flex justify-between items-center w-full px-lg py-sm max-w-container-max mx-auto">
+<div class="flex items-center gap-xl">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">CareerForge AI</div>
+<div class="hidden md:flex gap-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors active:scale-95 duration-150 py-sm" href="#">Dashboard</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 active:scale-95 duration-150 py-sm" href="#">Jobs</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors active:scale-95 duration-150 py-sm" href="#">Assessments</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors active:scale-95 duration-150 py-sm" href="#">Mentorship</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="font-label-md text-label-md text-primary hover:text-primary-fixed transition-colors">Switch to Admin</button>
+<div class="flex gap-sm text-on-surface-variant">
+<button class="hover:text-primary transition-colors p-sm rounded-full hover:bg-surface-variant"><span class="material-symbols-outlined" data-icon="notifications">notifications</span></button>
+<button class="hover:text-primary transition-colors p-sm rounded-full hover:bg-surface-variant"><span class="material-symbols-outlined" data-icon="settings">settings</span></button>
+</div>
+<img alt="User profile" class="w-8 h-8 rounded-full border border-outline-variant object-cover" data-alt="A small, circular profile picture of a young professional in a futuristic, sleek dark-themed UI context. Sharp focus, professional lighting, conveying competence and technical skill." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKh-_LV1Jp6ir2yFgAZzceNeIQCpwI1Lhs8fHIDTnJdP1y3-NaD8ucXnqxoXr0F1DHK2bQ1thI228-X-oMu4qkY0YJD8wQhVGdfRTvpqZSs5bl52uwULsxzs_FPPGUd6dLjv9e_Rrp1wu5lM_gXPZNY3bse9o0S1xs2UrQvYql3IJUjNWQb-cfuzB5o0yfsmsV0ktTlzna7BSZZ5nxto_XrgLtw-tzRCBfcb12m9wuz3il4NIyAbS5DA"/>
+</div>
+</div>
+</nav>
+<div class="flex flex-1 max-w-container-max mx-auto w-full">
+<!-- SideNavBar / Filters -->
+<aside class="hidden lg:flex flex-col h-screen py-lg bg-surface-container-lowest dark:bg-surface-container-lowest font-label-md text-label-md border-r border-outline-variant dark:border-outline-variant flat no shadows w-64 sticky top-[65px] overflow-y-auto shrink-0 px-md">
+<div class="mb-xl">
+<div class="font-headline-md text-headline-md font-black text-primary mb-xs">Forge AI</div>
+<div class="text-on-surface-variant text-body-sm font-body-sm">Career Co-pilot</div>
+</div>
+<div class="flex flex-col gap-xs mb-xl">
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all rounded-DEFAULT" href="#">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span>Career Assistant</span>
+</a>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all rounded-DEFAULT" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+<span>Resume Builder</span>
+</a>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all rounded-DEFAULT" href="#">
+<span class="material-symbols-outlined" data-icon="interpreter_mode">interpreter_mode</span>
+<span>Mock Interviews</span>
+</a>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all rounded-DEFAULT" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span>Skill Gap Analysis</span>
+</a>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all rounded-DEFAULT" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</div>
+<!-- Advanced Filters Sidebar Section -->
+<div class="border-t border-outline-variant pt-lg mt-auto pb-xl">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface mb-md">Refine Search</h3>
+<div class="mb-md">
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-xs">Tech Stack</label>
+<div class="flex flex-wrap gap-xs">
+<span class="bg-primary-container text-on-primary-container px-sm py-xs rounded-full font-label-sm text-label-sm cursor-pointer hover:bg-primary-fixed transition-colors">React</span>
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm cursor-pointer hover:bg-surface-container-highest transition-colors border border-outline-variant">Python</span>
+<span class="bg-primary-container text-on-primary-container px-sm py-xs rounded-full font-label-sm text-label-sm cursor-pointer hover:bg-primary-fixed transition-colors">Node.js</span>
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm cursor-pointer hover:bg-surface-container-highest transition-colors border border-outline-variant">TypeScript</span>
+</div>
+</div>
+<div class="mb-md">
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-xs">Job Type</label>
+<div class="flex flex-col gap-xs">
+<label class="flex items-center gap-sm text-body-sm font-body-sm text-on-surface cursor-pointer">
+<input checked="" class="rounded-sm border-outline-variant bg-surface-container-lowest text-primary focus:ring-primary focus:ring-offset-surface-container-lowest" type="checkbox"/>
+                            Full-time
+                        </label>
+<label class="flex items-center gap-sm text-body-sm font-body-sm text-on-surface cursor-pointer">
+<input class="rounded-sm border-outline-variant bg-surface-container-lowest text-primary focus:ring-primary focus:ring-offset-surface-container-lowest" type="checkbox"/>
+                            Contract
+                        </label>
+</div>
+</div>
+<button class="w-full mt-md bg-primary text-on-primary font-label-md text-label-md py-sm rounded-DEFAULT hover:bg-primary-fixed transition-colors">Apply Filters</button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 p-lg md:p-xl w-full">
+<!-- Search & Filter Bar (Top) -->
+<div class="bg-surface-container rounded-lg p-md mb-xl border border-outline-variant flex flex-col md:flex-row gap-md items-end">
+<div class="flex-1 w-full">
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-xs">Search Role or Keyword</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-DEFAULT py-sm pl-[36px] pr-sm text-body-md font-body-md text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary transition-all outline-none" placeholder="e.g. Senior Frontend Engineer" type="text"/>
+</div>
+</div>
+<div class="w-full md:w-48">
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-xs">Location</label>
+<select class="w-full bg-surface-container-low border border-outline-variant rounded-DEFAULT py-sm px-sm text-body-md font-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all outline-none appearance-none">
+<option>Remote</option>
+<option>San Francisco, CA</option>
+<option>New York, NY</option>
+</select>
+</div>
+<div class="w-full md:w-48">
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-xs">Salary Range</label>
+<select class="w-full bg-surface-container-low border border-outline-variant rounded-DEFAULT py-sm px-sm text-body-md font-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary transition-all outline-none appearance-none">
+<option>$120k - $150k</option>
+<option>$150k - $180k</option>
+<option>$180k+</option>
+</select>
+</div>
+</div>
+<!-- Header -->
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h1 class="font-headline-lg text-headline-lg font-semibold text-on-surface">Recommended Roles</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Showing 24 high-match opportunities based on your profile.</p>
+</div>
+<div class="hidden sm:flex items-center gap-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sort by:</span>
+<select class="bg-transparent border-none text-primary font-label-md text-label-md cursor-pointer focus:ring-0">
+<option class="bg-surface">Match Score</option>
+<option class="bg-surface">Date Posted</option>
+</select>
+</div>
+</div>
+<!-- Bento Grid Job Listings -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+<!-- Card 1: High Match Focus -->
+<div class="col-span-1 lg:col-span-2 bg-surface-container rounded-lg border border-primary/30 p-lg relative overflow-hidden group hover:border-primary/60 transition-colors">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-bl-full -mr-16 -mt-16 blur-2xl"></div>
+<div class="flex flex-col md:flex-row justify-between gap-md relative z-10">
+<div class="flex gap-md">
+<div class="w-16 h-16 bg-surface rounded-md border border-outline-variant flex items-center justify-center shrink-0">
+<img alt="NexusTech Logo" class="w-10 h-10 object-contain" data-alt="A highly stylized, minimalist tech company logo featuring a geometric 'N' in neon cyan against a dark slate background. Sharp vector style, conveying modern software engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwx8xdLzKRV4PanV_mkwSWv7Il37tQ7b15tWtiPvDIRxE3bfe8N9YJQMJbN8gYcTRijR2Lu6apX_a9EfV-_q0Q_7k1Uu0PA4eu8Tb4yGPKamp2_v3yh-SgzPiUc01Vt13aiPysYGP0haxG5IYxJfIoPY-GVFvVz-nmvv3X1iZi5UsEi3Oj8CznUPi0f7twS1LcGcskNKNKeRzwWD039G-AHL3NdWixVWd-qHr6kccv72Abq2it9S_Oxg"/>
+</div>
+<div>
+<div class="flex items-center gap-sm mb-xs">
+<h2 class="font-headline-md text-headline-md font-semibold text-on-surface">Staff Full Stack Engineer</h2>
+<span class="bg-primary/20 text-primary px-sm py-xs rounded-full font-label-sm text-label-sm border border-primary/30 flex items-center gap-xs">
+<span class="material-symbols-outlined text-[14px]">bolt</span> 98% Match
+                                    </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-sm">NexusTech Solutions • Remote (US)</p>
+<div class="flex flex-wrap gap-xs">
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">React</span>
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">Node.js</span>
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">System Design</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-start md:items-end justify-between">
+<div class="font-label-md text-label-md text-on-surface text-right mb-md md:mb-0">
+                                $160k - $210k <span class="text-on-surface-variant font-body-sm text-body-sm">/ yr</span>
+</div>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-lg py-sm rounded-DEFAULT hover:bg-primary-fixed transition-colors">Apply Now</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-lg border border-outline-variant p-md hover:border-outline transition-colors flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-md">
+<div class="w-12 h-12 bg-surface rounded-md border border-outline-variant flex items-center justify-center shrink-0">
+<img alt="DataFlow Logo" class="w-8 h-8 object-contain" data-alt="A sleek logo for a data company, featuring an abstract grid or database icon in subtle blue and white tones on a dark background. Minimalist, enterprise software aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHlIGF0KPoTKZDMFqR8xB3Fcsv8uQ7KaZkJ0j_i2auhPAAIVcBnIFb9WIJoLwgzvWbIxZKIUhtq4icMIdL65EbscF3rqhrr8hDaaxzAmJ_A9hwfdGoii6iCTS-cye3Nvc27wf1VYfQOTIUg5TLwPGEXkzYB8jCUUYjZS5lKMkN0SkAlCpIJqU2-NwTmcM8ViRWoLFsBMlz7HwE3i5kc5_Qp2FB-KMGW4oJSAw8Y8Gz6CCvtvjNpEF9fQ"/>
+</div>
+<div class="text-right">
+<span class="text-primary font-label-md text-label-md">92% Match</span>
+<div class="text-on-surface-variant font-label-sm text-label-sm mt-xs">2 days ago</div>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface mb-xs">Senior Frontend Developer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">DataFlow Analytics • New York, NY (Hybrid)</p>
+<div class="flex flex-wrap gap-xs mb-md">
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">React</span>
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">TypeScript</span>
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">D3.js</span>
+</div>
+</div>
+<div class="flex justify-between items-center border-t border-outline-variant pt-md">
+<span class="font-label-md text-label-md text-on-surface">$140k - $170k</span>
+<button class="text-primary font-label-md text-label-md hover:text-primary-fixed transition-colors border border-primary px-md py-xs rounded-DEFAULT hover:bg-primary/10">View Details</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-lg border border-outline-variant p-md hover:border-outline transition-colors flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-md">
+<div class="w-12 h-12 bg-surface rounded-md border border-outline-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[28px]" data-icon="cloud">cloud</span>
+</div>
+<div class="text-right">
+<span class="text-tertiary-container font-label-md text-label-md">88% Match</span>
+<div class="text-on-surface-variant font-label-sm text-label-sm mt-xs">1 week ago</div>
+</div>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface mb-xs">UI/UX Engineer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md">CloudScale • Remote (Global)</p>
+<div class="flex flex-wrap gap-xs mb-md">
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">Figma</span>
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">React</span>
+<span class="bg-surface-variant text-on-surface px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">Tailwind</span>
+</div>
+</div>
+<div class="flex justify-between items-center border-t border-outline-variant pt-md">
+<span class="font-label-md text-label-md text-on-surface">$130k - $160k</span>
+<button class="text-primary font-label-md text-label-md hover:text-primary-fixed transition-colors border border-primary px-md py-xs rounded-DEFAULT hover:bg-primary/10">View Details</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface-dim font-body-sm text-body-sm w-full py-xl border-t border-outline-variant dark:border-outline-variant flat no shadows mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-lg max-w-container-max mx-auto gap-md">
+<div class="font-label-md text-label-md font-bold text-on-surface">
+                © 2024 CareerForge AI. All rights reserved.
+            </div>
+<div class="flex flex-wrap justify-center md:justify-end gap-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary rounded-sm outline-none" href="#">Platform Status</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary rounded-sm outline-none" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary rounded-sm outline-none" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary rounded-sm outline-none" href="#">Help Center</a>
+</div>
+</div>
+</footer>
+</body></html>

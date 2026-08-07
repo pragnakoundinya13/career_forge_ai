@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CareerForge AI - AI-Powered Placement for Engineering Students</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#2fd9f4",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "surface-container-lowest": "#000f21",
+                      "tertiary-fixed": "#ffddb8",
+                      "surface": "#031427",
+                      "surface-bright": "#2a3a4f",
+                      "error": "#ffb4ab",
+                      "on-primary-fixed": "#001f25",
+                      "surface-container-low": "#0b1c30",
+                      "on-surface-variant": "#bbc9cd",
+                      "inverse-primary": "#006877",
+                      "surface-container": "#102034",
+                      "surface-variant": "#26364a",
+                      "on-background": "#d3e4fe",
+                      "on-secondary-container": "#adb4ce",
+                      "on-secondary-fixed-variant": "#3f465c",
+                      "surface-container-highest": "#26364a",
+                      "error-container": "#93000a",
+                      "background": "#031427",
+                      "tertiary": "#ffd6a7",
+                      "on-surface": "#d3e4fe",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "on-error": "#690005",
+                      "on-secondary": "#283044",
+                      "secondary-fixed-dim": "#bec6e0",
+                      "surface-container-high": "#1b2b3f",
+                      "secondary": "#bec6e0",
+                      "inverse-on-surface": "#213145",
+                      "on-primary-fixed-variant": "#004e5a",
+                      "surface-dim": "#031427",
+                      "on-tertiary": "#472a00",
+                      "on-primary": "#00363e",
+                      "outline-variant": "#3c494c",
+                      "on-tertiary-fixed": "#2a1700",
+                      "inverse-surface": "#d3e4fe",
+                      "primary": "#8aebff",
+                      "primary-fixed": "#a2eeff",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-fixed": "#131b2e",
+                      "secondary-fixed": "#dae2fd",
+                      "tertiary-container": "#ffb147",
+                      "outline": "#859397",
+                      "primary-fixed-dim": "#2fd9f4",
+                      "primary-container": "#22d3ee",
+                      "on-primary-container": "#005763",
+                      "secondary-container": "#3f465c",
+                      "on-tertiary-container": "#704500"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "lg": "24px",
+                      "margin-mobile": "16px",
+                      "md": "16px",
+                      "xl": "32px",
+                      "xs": "4px",
+                      "xxl": "48px",
+                      "sm": "8px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "JetBrains Mono"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        .glow-effect {
+            box-shadow: 0 0 20px rgba(47, 217, 244, 0.15);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+        @media (min-width: 1024px) {
+            .bento-grid {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: auto auto;
+            }
+            .bento-item-1 { grid-column: 1 / 3; }
+            .bento-item-2 { grid-column: 3 / 4; grid-row: 1 / 3; }
+            .bento-item-3 { grid-column: 1 / 2; }
+            .bento-item-4 { grid-column: 2 / 3; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation (Landing Page Mode - Modified from JSON) -->
+<header class="bg-surface dark:bg-surface-dim font-body-md text-body-md docked full-width top-0 border-b border-outline-variant dark:border-outline-variant flat no shadows w-full sticky z-50">
+<div class="flex justify-between items-center w-full px-lg py-sm max-w-container-max mx-auto">
+<!-- Brand -->
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">
+                CareerForge AI
+            </div>
+<!-- Desktop Nav Links -->
+<nav class="hidden md:flex items-center gap-xl">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#features">Features</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#how-it-works">How it Works</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#partners">Partners</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-md">
+<a class="hidden md:inline-flex items-center justify-center font-label-md text-label-md px-md py-sm border border-primary text-primary rounded hover:bg-primary/10 transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background" href="#">Log In</a>
+<a class="inline-flex items-center justify-center font-label-md text-label-md px-md py-sm bg-primary text-on-primary rounded hover:bg-primary-fixed-dim transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background font-semibold" href="#">Get Started</a>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative pt-xxl pb-xxl px-lg overflow-hidden flex items-center justify-center min-h-[819px]">
+<!-- Decorative background elements -->
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-tertiary-container rounded-full blur-[100px]"></div>
+</div>
+<div class="max-w-container-max mx-auto relative z-10 grid lg:grid-cols-2 gap-xl items-center w-full">
+<div class="space-y-xl max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high border border-outline-variant font-label-sm text-label-sm text-primary">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                        Built for 6th-Semester Engineering Students
+                    </div>
+<h1 class="font-display-lg text-display-lg text-on-surface">
+                        Accelerate Your <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Placement Journey</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        CareerForge AI is an intelligent co-pilot that analyzes your technical skills, builds industry-ready resumes, and connects you directly with top-tier engineering roles.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-md pt-sm">
+<a class="inline-flex items-center justify-center gap-2 font-label-md text-label-md px-xl py-4 bg-primary text-on-primary rounded hover:bg-primary-fixed-dim transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background font-semibold w-full sm:w-auto" href="#">
+                            Get Started
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 font-label-md text-label-md px-xl py-4 border border-outline-variant text-on-surface rounded hover:bg-surface-container-high hover:border-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background w-full sm:w-auto" href="#features">
+                            Learn More
+                        </a>
+</div>
+<div class="pt-lg flex items-center gap-4 text-on-surface-variant">
+<div class="flex -space-x-3">
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A small circular avatar of a young professional wearing glasses in a modern office setting. High contrast, clean lighting, corporate modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0biyjtu_HCYDwV-9VcmjT_OrE5KQ_Z6ZAW9_2LgrZhzjUucTw1QJhBAW_nxu8GvYWkdpAlhTMzku1boGTuILCzIy9O9Yx9JZI39dbGnCV14UOdlEV81KeUm7JW6RWmPgKN9nX6dS7c6jPNf-9fFyXqe-xcIBZSII-p5sRxHkmkd1Xvhs--UZXQoqW9R1dDHugtaxOuNGdG0EL3cMnJ9A8KkHbW6gC9NHATAEMsqqLjXkDR-uCZ042lA"/>
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A small circular avatar of a confident software engineer looking directly at the camera. Professional studio lighting, dark background, sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDImI8-RXNKFT0o6gkOQRtydoL0lqH0NbB5OEEBDrDUXkENGeuEChEPiu1yZmod4pbMz6L9A-drwK2S9cgCCf69UUM5YLhxnVo2M2w4Ed3_IfUcIz1AkWID0kFeXetleQkMSSlrcdZ9ob94hb1KBW_ngWosI_fFOm3F0l7HgnP6To3EhA-iWq6g9JoQDVVENKwPfH8PAQeWwRz4wtUoAuB5TcZGdv5TPX5nUikPLZ9XCsKxcZp3dvY4eQ"/>
+<img class="w-10 h-10 rounded-full border-2 border-background object-cover" data-alt="A small circular avatar of a female data scientist with a subtle smile. Minimalist background, high-key lighting, modern corporate style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4Ei4_bL7JC77rgkYqkB8KR50sknlxGLgU2RESr5WGlB-Rcj-n3_-lSh8ONLRpVzmdjgbUp0_N2OtUaHwZpKRJPfsA5Gmqlh2nIvj8Z13DHtusMghIrVGrVRCWCmx-CLiYWpA5gCD6qIjRx0N9an_fAGKpNgPA99Z2IrhGAQKDKU-ew8ZNbZ3YQZx4tI9fYHVs9h_wkUL-yUrUcg1GwhZN5yfUG4pbHncZ6TA7JjD8WJVDIsOQEKYYiw"/>
+</div>
+<span class="font-label-sm text-label-sm">Joined by 10,000+ students</span>
+</div>
+</div>
+<div class="relative hidden lg:block h-[500px] w-full rounded-xl border border-outline-variant bg-surface-container-low overflow-hidden glow-effect">
+<!-- Abstract representation of the AI dashboard -->
+<div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNTQuNjI3IDU0LjYyN3YtLjM1M2guMzUzdi4zNTN6TTUuMzczIDUuMzczdi0uMzUzaC4zNTN2LjM1M3oiIGZpbGw9IiMzYzQ5NGMiIGZpbGwtb3BhY2l0eT0iLjIiIGZpbGwtcnVsZT0iZXZlbm9kZCIvPjwvc3ZnPg==')] opacity-50"></div>
+<div class="absolute top-8 left-8 right-8 bottom-8 flex flex-col gap-sm">
+<div class="h-12 w-full bg-surface rounded border border-outline-variant flex items-center px-4 justify-between">
+<div class="w-32 h-3 bg-surface-variant rounded"></div>
+<div class="w-8 h-8 rounded-full bg-surface-variant"></div>
+</div>
+<div class="flex-grow flex gap-sm">
+<div class="w-1/3 bg-surface rounded border border-outline-variant p-4 flex flex-col gap-4">
+<div class="w-24 h-3 bg-surface-variant rounded"></div>
+<div class="w-full h-32 bg-surface-container rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-4xl">analytics</span>
+</div>
+<div class="space-y-2 mt-auto">
+<div class="w-full h-2 bg-surface-variant rounded"></div>
+<div class="w-2/3 h-2 bg-surface-variant rounded"></div>
+</div>
+</div>
+<div class="w-2/3 bg-surface rounded border border-outline-variant p-4 flex flex-col gap-4">
+<div class="w-32 h-3 bg-surface-variant rounded"></div>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-primary-container/10 text-primary rounded-full text-[10px] font-label-sm border border-primary/20">React</span>
+<span class="px-2 py-1 bg-primary-container/10 text-primary rounded-full text-[10px] font-label-sm border border-primary/20">Python</span>
+<span class="px-2 py-1 bg-surface-variant text-on-surface-variant rounded-full text-[10px] font-label-sm">AWS</span>
+</div>
+<div class="w-full h-full bg-surface-container rounded mt-2 border border-outline-variant border-dashed"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features (Bento Grid) -->
+<section class="py-xxl px-lg bg-surface-container-lowest" id="features">
+<div class="max-w-container-max mx-auto">
+<div class="mb-xl text-center">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">Engineered for Success</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Comprehensive tools designed to bridge the gap between academic knowledge and industry requirements.</p>
+</div>
+<div class="bento-grid">
+<!-- Feature 1: AI Placement -->
+<div class="bento-item-1 bg-surface-container rounded-xl p-xl border border-outline-variant flex flex-col md:flex-row gap-lg items-start group hover:border-surface-tint transition-colors">
+<div class="flex-grow space-y-md">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">smart_toy</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">AI-Powered Placement</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Our proprietary AI matches your unique skill profile against thousands of open technical roles, predicting your success probability and optimizing your application strategy.</p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-primary hover:text-primary-fixed transition-colors mt-sm" href="#">Explore Matching <span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+</div>
+<div class="w-full md:w-1/2 h-48 bg-surface-dim rounded-lg border border-outline-variant overflow-hidden relative">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="A sleek, dark-mode user interface showing a network graph connecting a central user node to various company logos and job titles. Glowing cyan lines indicate strong match percentages. High-tech, clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSSPeuXyxv-d_vbKCQdnq2w4LI5Ih6di-8ECa0ReSncixI4xoBIX963ksNU8gXmify5bKPB7h_KCBDB8TO5CHD3FZdbfh270Hlo1b3L8swt2hsG7WuQFFDnY8Gn6pG4Bch18ELGDIk18TNTNlmq3bse994BeO21PnlMSNepIxna1X0ESY51QS_gtPjWDw8arB9mCbbkfRSmd94JdXp-fXs85IfBJH9uLkUM7aeXZZwXBZ02KxuIMfWmg"/>
+</div>
+</div>
+<!-- Feature 2: Skill Gap -->
+<div class="bento-item-2 bg-surface-container rounded-xl p-xl border border-outline-variant flex flex-col gap-md group hover:border-surface-tint transition-colors">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">analytics</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Skill Gap Analysis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Identify exactly what technical skills you need to land your dream role. Get a personalized roadmap to upskill efficiently before campus placements begin.</p>
+<div class="mt-auto pt-md space-y-3">
+<div class="space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface">Data Structures</span>
+<span class="text-primary">85%</span>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[85%]"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between font-label-sm text-label-sm">
+<span class="text-on-surface">System Design</span>
+<span class="text-error">40%</span>
+</div>
+<div class="h-2 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-error rounded-full w-[40%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature 3: Connections -->
+<div class="bento-item-3 bg-surface-container rounded-xl p-xl border border-outline-variant flex flex-col gap-md group hover:border-surface-tint transition-colors">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">handshake</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">Direct Industry Connections</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bypass the standard applicant pool. Top hiring partners review certified CareerForge profiles directly.</p>
+</div>
+<!-- Feature 4: Resume Builder -->
+<div class="bento-item-4 bg-surface-container rounded-xl p-xl border border-outline-variant flex flex-col gap-md group hover:border-surface-tint transition-colors">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">description</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface text-lg">ATS-Optimized Resumes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Generate developer-centric resumes that pass automated screening systems with targeted keyword optimization.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (From JSON) -->
+<footer class="bg-surface dark:bg-surface-dim font-body-sm text-body-sm w-full py-xl border-t border-outline-variant dark:border-outline-variant flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-center px-lg max-w-container-max mx-auto gap-md">
+<div class="font-label-md text-label-md font-bold text-on-surface">
+                © 2024 CareerForge AI. All rights reserved.
+            </div>
+<nav class="flex flex-wrap justify-center gap-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded px-1" href="#">Platform Status</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded px-1" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded px-1" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary focus:outline-none rounded px-1" href="#">Help Center</a>
+</nav>
+</div>
+</footer>
+</body></html>

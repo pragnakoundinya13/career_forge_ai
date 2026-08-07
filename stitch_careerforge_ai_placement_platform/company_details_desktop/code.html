@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Company Details - CareerForge AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#2fd9f4",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "surface-container-lowest": "#000f21",
+                        "tertiary-fixed": "#ffddb8",
+                        "surface": "#031427",
+                        "surface-bright": "#2a3a4f",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#001f25",
+                        "surface-container-low": "#0b1c30",
+                        "on-surface-variant": "#bbc9cd",
+                        "inverse-primary": "#006877",
+                        "surface-container": "#102034",
+                        "surface-variant": "#26364a",
+                        "on-background": "#d3e4fe",
+                        "on-secondary-container": "#adb4ce",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "surface-container-highest": "#26364a",
+                        "error-container": "#93000a",
+                        "background": "#031427",
+                        "tertiary": "#ffd6a7",
+                        "on-surface": "#d3e4fe",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-error": "#690005",
+                        "on-secondary": "#283044",
+                        "secondary-fixed-dim": "#bec6e0",
+                        "surface-container-high": "#1b2b3f",
+                        "secondary": "#bec6e0",
+                        "inverse-on-surface": "#213145",
+                        "on-primary-fixed-variant": "#004e5a",
+                        "surface-dim": "#031427",
+                        "on-tertiary": "#472a00",
+                        "on-primary": "#00363e",
+                        "outline-variant": "#3c494c",
+                        "on-tertiary-fixed": "#2a1700",
+                        "inverse-surface": "#d3e4fe",
+                        "primary": "#8aebff",
+                        "primary-fixed": "#a2eeff",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed": "#131b2e",
+                        "secondary-fixed": "#dae2fd",
+                        "tertiary-container": "#ffb147",
+                        "outline": "#859397",
+                        "primary-fixed-dim": "#2fd9f4",
+                        "primary-container": "#22d3ee",
+                        "on-primary-container": "#005763",
+                        "secondary-container": "#3f465c",
+                        "on-tertiary-container": "#704500"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "xs": "4px",
+                        "xxl": "48px",
+                        "sm": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["JetBrains Mono"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-sm": ["JetBrains Mono"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap');
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md h-screen flex overflow-hidden">
+<!-- SideNavBar -->
+<nav class="bg-surface-container-lowest dark:bg-surface-container-lowest h-full w-64 fixed left-0 top-0 border-r border-outline-variant dark:border-outline-variant hidden lg:flex flex-col h-screen py-lg z-50">
+<div class="px-lg mb-xl">
+<h1 class="font-headline-md text-headline-md font-black text-primary">Forge AI</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Career Co-pilot</p>
+</div>
+<div class="flex-1 flex flex-col gap-sm">
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">smart_toy</span> Career Assistant
+            </a>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">description</span> Resume Builder
+            </a>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">interpreter_mode</span> Mock Interviews
+            </a>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">analytics</span> Skill Gap Analysis
+            </a>
+<div class="mt-auto">
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined">settings</span> Settings
+                </a>
+</div>
+</div>
+<div class="px-lg mt-md">
+<button class="w-full bg-primary text-on-primary py-sm rounded-DEFAULT font-label-md text-label-md hover:bg-primary-fixed transition-colors">Upload Resume</button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col lg:ml-64 overflow-y-auto">
+<!-- TopNavBar (Mobile/Tablet fallback - simplified for demo as per prompt instructions, focusing on canvas) -->
+<header class="bg-surface dark:bg-surface-dim font-body-md text-body-md docked full-width top-0 border-b border-outline-variant dark:border-outline-variant flex justify-between items-center w-full px-lg py-sm max-w-container-max mx-auto lg:hidden sticky z-40">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">CareerForge AI</span>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary">notifications</span>
+<span class="material-symbols-outlined text-primary">settings</span>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 max-w-container-max mx-auto w-full p-lg lg:p-xxl">
+<!-- Company Hero Banner -->
+<div class="relative w-full h-[320px] rounded-lg overflow-hidden border border-outline-variant mb-xl bg-surface-container">
+<div class="bg-cover bg-center w-full h-full absolute inset-0 opacity-40 mix-blend-overlay" data-alt="A futuristic, clean corporate office exterior or abstract architectural pattern representing a leading tech company. Dark blue and cyan tones, professional, sleek, conveying innovation and scale. Subtle geometric structures reflecting high-end corporate identity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCz8Pt6rx5fcoi8J0twzFHVVO3IBBaiL28qmMHXHeepkJSQRcSESHr2JAuBi7kKXg4lryGLyUBRBOZ3J92F5GuQQV3NgAsxFty0C1wk4MeaJf0K80mg_DqxAATk-vrRZVnuyScXStGNA0wmRo5oSix3hmvVqwBhNVncU0ygpIX51Qy4rFGs134GgGUvXxYskZYAXX1O-BSHmXIau_Lsgvvc2EZcCqCp5nNSh_kppTwGgxUkAIN-Y_sLPg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full flex flex-col md:flex-row items-end gap-lg">
+<!-- Company Logo Placeholder -->
+<div class="w-24 h-24 rounded-lg bg-surface flex items-center justify-center border border-outline-variant shadow-md">
+<span class="material-symbols-outlined text-display-lg text-primary">domain</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-sm mb-xs">
+<h1 class="font-display-lg text-display-lg text-on-surface">Nexus Systems</h1>
+<span class="material-symbols-outlined text-primary" title="Verified Hiring Partner">verified</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Global leader in decentralized cloud infrastructure and AI-driven data logistics.</p>
+</div>
+<div class="flex gap-md mt-md md:mt-0">
+<button class="px-lg py-sm rounded-DEFAULT border border-primary text-primary font-label-md text-label-md hover:bg-surface-variant transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span> Save
+                        </button>
+<button class="px-lg py-sm rounded-DEFAULT bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-fixed transition-colors">
+                            Apply to Nexus
+                        </button>
+</div>
+</div>
+</div>
+<!-- Bento Grid Layout for Details -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg mb-xl">
+<!-- Left Column: About & Culture -->
+<div class="md:col-span-8 flex flex-col gap-lg">
+<!-- About Section -->
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-lg">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-md">About the Company</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md leading-relaxed">
+                            Nexus Systems is pioneering the next generation of resilient compute networks. We believe in empowering developers with infrastructure that adapts dynamically to load, threat vectors, and data gravity. Working here means solving distributed systems problems at planetary scale.
+                        </p>
+<div class="flex flex-wrap gap-sm">
+<span class="bg-surface-variant text-on-surface-variant px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">Enterprise Software</span>
+<span class="bg-surface-variant text-on-surface-variant px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">Cloud Infrastructure</span>
+<span class="bg-surface-variant text-on-surface-variant px-sm py-xs rounded-full font-label-sm text-label-sm border border-outline-variant">10,000+ Employees</span>
+</div>
+</div>
+<!-- What They Look For (AI Extracted) -->
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-lg relative overflow-hidden">
+<!-- Subtle decorative background element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+<div class="flex items-center gap-sm mb-md">
+<span class="material-symbols-outlined text-primary">psychology</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Candidate Profile Matrix</h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-lg border-l-2 border-primary pl-md">
+                            CareerForge AI analysis of 500+ recent Nexus hires indicates strong preference for systems-level thinking over pure framework knowledge.
+                        </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<!-- Trait 1 -->
+<div class="p-md bg-surface-container rounded-DEFAULT border border-outline-variant">
+<h3 class="font-label-md text-label-md text-primary mb-xs">Systems Design Proficiency</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Emphasis on trade-off articulation in distributed environments.</p>
+</div>
+<!-- Trait 2 -->
+<div class="p-md bg-surface-container rounded-DEFAULT border border-outline-variant">
+<h3 class="font-label-md text-label-md text-primary mb-xs">Language Agnosticism</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Preference for core CS fundamentals over syntax memorization.</p>
+</div>
+<!-- Trait 3 -->
+<div class="p-md bg-surface-container rounded-DEFAULT border border-outline-variant">
+<h3 class="font-label-md text-label-md text-primary mb-xs">Ownership Mentality</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Demonstrated history of driving technical initiatives end-to-end.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Quick Stats & Benefits -->
+<div class="md:col-span-4 flex flex-col gap-lg">
+<!-- Match Score Widget -->
+<div class="bg-surface-container-highest border border-primary/30 rounded-lg p-lg flex flex-col items-center text-center">
+<div class="relative w-24 h-24 mb-md flex items-center justify-center">
+<!-- Circular Progress Placeholder -->
+<svg class="w-full h-full transform -rotate-90 absolute inset-0" viewbox="0 0 36 36">
+<path class="text-surface-variant" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3"></path>
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="85, 100" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<span class="font-display-lg text-display-lg text-primary text-3xl">85%</span>
+</div>
+<h3 class="font-label-md text-label-md text-on-surface mb-xs">AI Match Score</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your technical profile aligns strongly with their current infrastructure focus.</p>
+</div>
+<!-- Benefits List -->
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-lg">
+<h2 class="font-label-md text-label-md text-on-surface mb-md pb-xs border-b border-outline-variant">Core Benefits</h2>
+<ul class="flex flex-col gap-sm">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-sm mt-xs">health_and_safety</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">100% covered premiums</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-sm mt-xs">school</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">$5k annual learning stipend</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-primary text-sm mt-xs">public</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Remote-first policy</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Active Openings Section -->
+<div class="mt-xl">
+<div class="flex justify-between items-end mb-md border-b border-outline-variant pb-sm">
+<h2 class="font-headline-md text-headline-md text-on-surface">Active Opportunities</h2>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center" href="#">View All <span class="material-symbols-outlined text-sm ml-xs">arrow_forward</span></a>
+</div>
+<div class="flex flex-col gap-sm">
+<!-- Job Card 1 -->
+<div class="bg-surface-container border border-outline-variant rounded-DEFAULT p-md flex flex-col md:flex-row justify-between items-start md:items-center hover:border-surface-tint transition-colors cursor-pointer group">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Senior Distributed Systems Engineer</h3>
+<div class="flex flex-wrap gap-md mt-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]">location_on</span> Remote, US</span>
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]">payments</span> $180k - $240k</span>
+</div>
+</div>
+<button class="mt-md md:mt-0 px-md py-xs border border-primary text-primary rounded-DEFAULT font-label-sm text-label-sm group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                            Analyze Fit
+                        </button>
+</div>
+<!-- Job Card 2 -->
+<div class="bg-surface-container border border-outline-variant rounded-DEFAULT p-md flex flex-col md:flex-row justify-between items-start md:items-center hover:border-surface-tint transition-colors cursor-pointer group">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Data Logistics Architect</h3>
+<div class="flex flex-wrap gap-md mt-xs font-body-sm text-body-sm text-on-surface-variant">
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]">location_on</span> Seattle, WA / Hybrid</span>
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-[16px]">payments</span> $200k - $275k</span>
+</div>
+</div>
+<button class="mt-md md:mt-0 px-md py-xs border border-primary text-primary rounded-DEFAULT font-label-sm text-label-sm group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                            Analyze Fit
+                        </button>
+</div>
+</div>
+</div>
+<!-- Footer (from JSON context) -->
+<footer class="mt-xxl border-t border-outline-variant dark:border-outline-variant py-xl flex flex-col md:flex-row justify-between items-center text-on-surface-variant font-body-sm">
+<p>© 2024 CareerForge AI. All rights reserved.</p>
+<div class="flex gap-lg mt-md md:mt-0">
+<a class="hover:text-primary transition-colors" href="#">Platform Status</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Help Center</a>
+</div>
+</footer>
+</main>
+</div>
+</body></html>

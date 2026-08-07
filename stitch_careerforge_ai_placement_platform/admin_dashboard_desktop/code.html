@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard - CareerForge AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#2fd9f4",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "surface-container-lowest": "#000f21",
+                      "tertiary-fixed": "#ffddb8",
+                      "surface": "#031427",
+                      "surface-bright": "#2a3a4f",
+                      "error": "#ffb4ab",
+                      "on-primary-fixed": "#001f25",
+                      "surface-container-low": "#0b1c30",
+                      "on-surface-variant": "#bbc9cd",
+                      "inverse-primary": "#006877",
+                      "surface-container": "#102034",
+                      "surface-variant": "#26364a",
+                      "on-background": "#d3e4fe",
+                      "on-secondary-container": "#adb4ce",
+                      "on-secondary-fixed-variant": "#3f465c",
+                      "surface-container-highest": "#26364a",
+                      "error-container": "#93000a",
+                      "background": "#031427",
+                      "tertiary": "#ffd6a7",
+                      "on-surface": "#d3e4fe",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "on-error": "#690005",
+                      "on-secondary": "#283044",
+                      "secondary-fixed-dim": "#bec6e0",
+                      "surface-container-high": "#1b2b3f",
+                      "secondary": "#bec6e0",
+                      "inverse-on-surface": "#213145",
+                      "on-primary-fixed-variant": "#004e5a",
+                      "surface-dim": "#031427",
+                      "on-tertiary": "#472a00",
+                      "on-primary": "#00363e",
+                      "outline-variant": "#3c494c",
+                      "on-tertiary-fixed": "#2a1700",
+                      "inverse-surface": "#d3e4fe",
+                      "primary": "#8aebff",
+                      "primary-fixed": "#a2eeff",
+                      "on-error-container": "#ffdad6",
+                      "on-secondary-fixed": "#131b2e",
+                      "secondary-fixed": "#dae2fd",
+                      "tertiary-container": "#ffb147",
+                      "outline": "#859397",
+                      "primary-fixed-dim": "#2fd9f4",
+                      "primary-container": "#22d3ee",
+                      "on-primary-container": "#005763",
+                      "secondary-container": "#3f465c",
+                      "on-tertiary-container": "#704500"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "lg": "24px",
+                      "margin-mobile": "16px",
+                      "md": "16px",
+                      "xl": "32px",
+                      "xs": "4px",
+                      "xxl": "48px",
+                      "sm": "8px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "JetBrains Mono"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #031427; /* Fallback to bg-background */
+        }
+        
+        /* Custom scrollbar for table container */
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 8px;
+            width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: theme('colors.surface-container-highest');
+            border-radius: theme('borderRadius.DEFAULT');
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background-color: theme('colors.outline-variant');
+            border-radius: theme('borderRadius.DEFAULT');
+        }
+        
+        /* Focus styles for accessibility */
+        *:focus-visible {
+            outline: none;
+            box-shadow: 0 0 0 2px theme('colors.primary');
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- Top Navigation Bar (Shared Component) -->
+<nav aria-label="Top Navigation" class="bg-surface dark:bg-surface-dim font-body-md text-body-md docked full-width top-0 border-b border-outline-variant dark:border-outline-variant flat no shadows flex justify-between items-center w-full px-lg py-sm max-w-container-max mx-auto hidden md:flex z-50 sticky top-0">
+<div class="flex items-center gap-lg">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed tracking-tight">CareerForge AI</span>
+<!-- Navigation Links -->
+<ul class="flex items-center gap-md ml-lg">
+<!-- Dashboard is active -->
+<li>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 hover:text-primary dark:hover:text-primary-fixed transition-colors block scale-95 duration-150" href="#">Dashboard</a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors block" href="#">Jobs</a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors block" href="#">Assessments</a>
+</li>
+<li>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors block" href="#">Mentorship</a>
+</li>
+</ul>
+</div>
+<div class="flex items-center gap-md">
+<!-- Search Bar (on left of trailing actions) -->
+<div class="relative mr-md group">
+<span aria-hidden="true" class="material-symbols-outlined absolute left-sm top-1/2 transform -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors text-lg">search</span>
+<input class="bg-surface-container-highest border border-outline-variant rounded pl-[32px] pr-sm py-[4px] text-on-surface font-body-sm text-body-sm w-48 focus:border-primary focus:ring-0 transition-colors placeholder:text-on-surface-variant" placeholder="Search..." type="text"/>
+</div>
+<!-- Actions -->
+<button aria-label="Switch to Admin" class="text-primary font-label-md text-label-md hover:text-primary-fixed transition-colors">Switch to Admin</button>
+<div class="flex items-center gap-sm">
+<button aria-label="Notifications" class="p-1 rounded hover:bg-surface-container-high transition-colors text-on-surface-variant hover:text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button aria-label="Settings" class="p-1 rounded hover:bg-surface-container-high transition-colors text-on-surface-variant hover:text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<img alt="User profile" class="w-8 h-8 rounded-full border border-outline-variant object-cover" data-alt="A small circular avatar showing a professional minimalist icon representing a user profile, rendered in sharp vectors against a dark background, fitting the high-end corporate AI aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYpF9ioax_bp_xBYNUI6G7GR2rmuaxENxGRR6V3YH9sshGpo59PZ-3QCJ4gVWdG6HD2MbashixspyS6NbnPS5a84viB63ic5o8QboF3It5akgkTw6prVIcDhZeHLMyuIow_ShlK6zeQNdmihzEgWug59ig01KSr52KSxtdzeg-ZDCt9BECg1p5oLz-zcnJZFDbbRvjY_MgixzlxujqJM2Is-v0NXevRLzeARoiV8J88dHbZ_2veL_nzQ"/>
+</div>
+</div>
+</nav>
+<!-- Main Layout Container -->
+<div class="flex flex-1 overflow-hidden relative">
+<!-- Side Navigation Bar (Shared Component) - Hidden on Mobile -->
+<aside aria-label="Sidebar Navigation" class="bg-surface-container-lowest dark:bg-surface-container-lowest font-label-md text-label-md h-full w-64 fixed left-0 top-0 border-r border-outline-variant dark:border-outline-variant flat no shadows hidden lg:flex flex-col py-lg z-40">
+<div class="px-md mb-xl flex items-center gap-sm">
+<img alt="AI Assistant Icon" class="w-10 h-10 rounded border border-outline-variant" data-alt="A sleek, highly technical artificial intelligence assistant icon in bright cyan glowing on a deep slate navy background, embodying the analytical and precise nature of the CareerForge AI platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9ctwx6c-KgX3mnvtgEv6zog6CwppH1WWTtkDo7hM6nvBJ_WGTTn11GewxU8iTAPcR0tKjuArG_T781KfHpeYlmYU6IN9fNdlX8OoMwmZVebnmCzqnlh-bRC02A6V5RpjwB9vPrrd_W04uTYKo6NE1jSV4UhaAj3KZ7dMSi1N4wNTdrF6Wo3WH3EoRFI0DrXUyd-HVowOneOuCHRHWkbaXp4jtkrVsRHklsm-CriKRMpZ_59zaCn25MA"/>
+<div>
+<h2 class="font-headline-md text-headline-md font-black text-primary leading-tight">Forge AI</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Career Co-pilot</p>
+</div>
+</div>
+<nav class="flex-1 overflow-y-auto mt-lg">
+<ul class="flex flex-col gap-xs">
+<li>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-lg">smart_toy</span>
+                            Career Assistant
+                        </a>
+</li>
+<li>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-lg">description</span>
+                            Resume Builder
+                        </a>
+</li>
+<li>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-lg">interpreter_mode</span>
+                            Mock Interviews
+                        </a>
+</li>
+<li>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-lg">analytics</span>
+                            Skill Gap Analysis
+                        </a>
+</li>
+<li>
+<a class="flex items-center gap-sm text-on-surface-variant dark:text-on-surface-variant px-md py-sm hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-all" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-lg">settings</span>
+                            Settings
+                        </a>
+</li>
+</ul>
+</nav>
+<div class="px-md mt-auto">
+<button class="w-full bg-primary hover:bg-primary-fixed text-on-primary font-label-md text-label-md py-sm rounded border border-transparent transition-colors focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface-container-lowest">
+                    Upload Resume
+                </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 w-full lg:ml-64 bg-background overflow-y-auto p-margin-mobile md:p-lg xl:p-xl transition-all duration-300">
+<!-- Page Header & Actions -->
+<header class="flex flex-col md:flex-row md:justify-between md:items-end gap-md mb-xl">
+<div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface font-bold tracking-tight mb-xs">Admin Overview</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Real-time metrics and student management.</p>
+</div>
+<div class="flex flex-wrap gap-sm">
+<button class="bg-surface-container border border-primary text-primary hover:bg-surface-container-high font-label-md text-label-md px-md py-xs rounded flex items-center gap-xs transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                        Add New Job
+                    </button>
+<button class="bg-primary text-on-primary hover:bg-primary-fixed font-label-md text-label-md px-md py-xs rounded flex items-center gap-xs transition-colors">
+<span class="material-symbols-outlined text-[18px]">summarize</span>
+                        Generate Placement Report
+                    </button>
+</div>
+</header>
+<!-- High-Level Stats (Bento Grid) -->
+<section aria-label="Key Statistics" class="grid grid-cols-1 md:grid-cols-3 gap-md mb-xl">
+<!-- Stat Card 1: Placement Rate -->
+<div class="bg-surface-container border border-outline-variant rounded p-md hover:border-outline transition-colors flex flex-col justify-between min-h-[140px] relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-sm opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-[48px] text-primary" data-weight="fill">trending_up</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-xs">Student Placement Rate</h3>
+<div class="flex items-baseline gap-sm">
+<span class="font-display-lg text-display-lg text-on-surface font-bold">87%</span>
+<span class="text-primary font-label-sm text-label-sm flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_upward</span> +2.4%</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest h-1 mt-md rounded-full overflow-hidden">
+<div class="bg-primary h-full" style="width: 87%"></div>
+</div>
+</div>
+<!-- Stat Card 2: Active Jobs -->
+<div class="bg-surface-container border border-outline-variant rounded p-md hover:border-outline transition-colors flex flex-col justify-between min-h-[140px] relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-sm opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-[48px] text-secondary" data-weight="fill">work</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-xs">Active Job Postings</h3>
+<div class="flex items-baseline gap-sm">
+<span class="font-display-lg text-display-lg text-on-surface font-bold">412</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-auto">Across 56 tech partners</p>
+</div>
+<!-- Stat Card 3: Upcoming Visits -->
+<div class="bg-surface-container border border-outline-variant rounded p-md hover:border-outline transition-colors flex flex-col justify-between min-h-[140px] relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-sm opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-[48px] text-tertiary" data-weight="fill">event</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-xs">Upcoming Company Visits</h3>
+<div class="flex items-baseline gap-sm">
+<span class="font-display-lg text-display-lg text-on-surface font-bold">14</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-auto">Next: Google on Oct 24</p>
+</div>
+</section>
+<!-- Student Management Table Section -->
+<section aria-label="Student Management" class="bg-surface-container border border-outline-variant rounded flex flex-col">
+<!-- Table Header & Filters -->
+<div class="p-md border-b border-outline-variant flex flex-col sm:flex-row justify-between items-start sm:items-center gap-md">
+<h2 class="font-headline-md text-headline-md font-semibold text-on-surface">Student Roster</h2>
+<div class="flex flex-wrap items-center gap-sm w-full sm:w-auto">
+<!-- Filter Input -->
+<div class="relative flex-1 sm:flex-none sm:w-64 group">
+<span aria-hidden="true" class="material-symbols-outlined absolute left-sm top-1/2 transform -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors text-lg">filter_list</span>
+<input class="w-full bg-surface-container-highest border border-outline-variant rounded pl-[32px] pr-sm py-xs text-on-surface font-label-md text-label-md focus:border-primary focus:ring-0 transition-colors placeholder:text-on-surface-variant" placeholder="Filter by name, skill, or status..." type="text"/>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-xs">
+<button class="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-sm py-[2px] rounded-full border border-transparent hover:bg-primary hover:text-on-primary transition-colors">All</button>
+<button class="bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm px-sm py-[2px] rounded-full border border-outline-variant hover:border-primary hover:text-primary transition-colors">Placed</button>
+<button class="bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm px-sm py-[2px] rounded-full border border-outline-variant hover:border-primary hover:text-primary transition-colors">Active</button>
+</div>
+</div>
+</div>
+<!-- Table Content -->
+<div class="overflow-x-auto custom-scrollbar">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant">
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium whitespace-nowrap">Student Name</th>
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium whitespace-nowrap">Cohort</th>
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium whitespace-nowrap">Top Skills</th>
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium whitespace-nowrap">Status</th>
+<th class="p-md font-label-md text-label-md text-on-surface-variant font-medium whitespace-nowrap text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-highest transition-colors group">
+<td class="p-md">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded bg-surface-container-highest flex items-center justify-center font-label-sm text-label-sm text-on-surface border border-outline-variant">AS</div>
+<div>
+<div class="font-body-md text-body-md font-medium text-on-surface">Alex Sterling</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">alex.s@university.edu</div>
+</div>
+</div>
+</td>
+<td class="p-md font-body-sm text-body-sm text-on-surface">Fall 2023 - CS</td>
+<td class="p-md">
+<div class="flex flex-wrap gap-xs">
+<span class="bg-surface-bright text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full border border-outline-variant">React</span>
+<span class="bg-surface-bright text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full border border-outline-variant">Node.js</span>
+<span class="bg-surface-bright text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full border border-outline-variant">AWS</span>
+</div>
+</td>
+<td class="p-md">
+<span class="inline-flex items-center gap-xs text-primary font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span> Interviewing</span>
+</td>
+<td class="p-md text-right">
+<button aria-label="View Profile" class="text-on-surface-variant hover:text-primary p-1 rounded opacity-0 group-hover:opacity-100 transition-all focus:opacity-100">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-highest transition-colors group">
+<td class="p-md">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded bg-surface-container-highest flex items-center justify-center font-label-sm text-label-sm text-on-surface border border-outline-variant">JL</div>
+<div>
+<div class="font-body-md text-body-md font-medium text-on-surface">Jamie Lin</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">jamie.l@university.edu</div>
+</div>
+</div>
+</td>
+<td class="p-md font-body-sm text-body-sm text-on-surface">Spring 2024 - DS</td>
+<td class="p-md">
+<div class="flex flex-wrap gap-xs">
+<span class="bg-surface-bright text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full border border-outline-variant">Python</span>
+<span class="bg-surface-bright text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full border border-outline-variant">TensorFlow</span>
+</div>
+</td>
+<td class="p-md">
+<span class="inline-flex items-center gap-xs text-secondary font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active Seeking</span>
+</td>
+<td class="p-md text-right">
+<button aria-label="View Profile" class="text-on-surface-variant hover:text-primary p-1 rounded opacity-0 group-hover:opacity-100 transition-all focus:opacity-100">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-highest transition-colors group">
+<td class="p-md">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded bg-surface-container-highest flex items-center justify-center font-label-sm text-label-sm text-on-surface border border-outline-variant">MR</div>
+<div>
+<div class="font-body-md text-body-md font-medium text-on-surface">Morgan Reed</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">morgan.r@university.edu</div>
+</div>
+</div>
+</td>
+<td class="p-md font-body-sm text-body-sm text-on-surface">Fall 2023 - SE</td>
+<td class="p-md">
+<div class="flex flex-wrap gap-xs">
+<span class="bg-surface-bright text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full border border-outline-variant">Java</span>
+<span class="bg-surface-bright text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full border border-outline-variant">Spring Boot</span>
+</div>
+</td>
+<td class="p-md">
+<span class="inline-flex items-center gap-xs text-on-surface-variant font-label-sm text-label-sm"><span class="w-1.5 h-1.5 rounded-full bg-outline"></span> Placed (Stripe)</span>
+</td>
+<td class="p-md text-right">
+<button aria-label="View Profile" class="text-on-surface-variant hover:text-primary p-1 rounded opacity-0 group-hover:opacity-100 transition-all focus:opacity-100">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination (Simple) -->
+<div class="p-sm border-t border-outline-variant flex justify-between items-center text-on-surface-variant font-body-sm text-body-sm">
+<span>Showing 1 to 3 of 145 entries</span>
+<div class="flex gap-xs">
+<button aria-label="Previous Page" class="p-1 rounded hover:bg-surface-container-high transition-colors disabled:opacity-50" disabled=""><span class="material-symbols-outlined">chevron_left</span></button>
+<button aria-label="Next Page" class="p-1 rounded hover:bg-surface-container-high transition-colors hover:text-primary"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface dark:bg-surface-dim font-body-sm text-body-sm w-full py-xl border-t border-outline-variant dark:border-outline-variant flat no shadows flex flex-col md:flex-row justify-between items-center px-lg max-w-container-max mx-auto z-50">
+<div class="font-label-md text-label-md font-bold text-on-surface mb-md md:mb-0">
+            CareerForge AI
+        </div>
+<ul class="flex flex-wrap justify-center gap-md mb-md md:mb-0">
+<li><a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary rounded px-1" href="#">Platform Status</a></li>
+<li><a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary rounded px-1" href="#">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary rounded px-1" href="#">Terms of Service</a></li>
+<li><a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors focus:ring-2 focus:ring-primary rounded px-1" href="#">Help Center</a></li>
+</ul>
+<div class="text-on-surface-variant dark:text-on-surface-variant">
+            © 2024 CareerForge AI. All rights reserved.
+        </div>
+</footer>
+</body></html>
